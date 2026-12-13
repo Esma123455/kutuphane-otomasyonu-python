@@ -5,10 +5,10 @@ Python ile geliştirilmiş, verileri metin dosyalarında (`.txt`) saklayan konso
 ## Ekran Görüntüleri
 
 **Üye Listeleme Ekranı**
-![Üye Listesi](kullanıcılar_ekran.png)
+![Üye Listesi](kullanicilar_ekran.png)
 
 **Kitap Listeleme Ekranı**
-![Kitap Listesi](books_ekran.png)
+![Kitap Listesi](kitaplar_ekran.png)
 
 ## Neler Yapılabilir?
 
